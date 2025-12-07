@@ -34,20 +34,24 @@ With the advent of crypto ETFs in the current market cycle, institutional invest
 - Zyfai (lending optimizer with a smart contract wallet frontend): see my research report on what is a smart contract wallet:  https://paragraph.com/@steveisemployed/onboarding-the-next-billion-web3-users-a-deep-dive-into-the-technicalities-and-applications-of-account-abstraction-and-eip-4337
 - Theoriq (AI managed yield, but honestly I'm not sure if it's just a buzzword for them, but they did raised a lot of funds, their alpha pool still yet to be released, and obviously you can't see their strategy which is closed source)
 
-2. Yield optimizer
+2. On chain asset management companies (the other shape our start up can take)
+- Steakhouse Financial
+- Gauntlet (they also do on chain governance but obviously has an asset management arm)
+
+3. Yield optimizer
 - Yearn finance
 - Beefy finance
 - Convex finance
 
-3. Institutional grade yield
+4. Institutional grade yield
 - Symbiotic (staking)
 
-4. Yield generating stable coins
+5. Yield generating stable coins
 - Ethena (on chain deposit but asset management off chain)
 - Resupply finance (fully on chain rehypothecation of DeFi loans)
 - USD0 (treasury yield, but depegged last year)
 
-5. RWA
+6. RWA
 - Blackrock Buidl fund (treasury bond yield on chain)
 - Paxos gold (coin pegged to gold price, kind of like the on chain gold ETF)
 
