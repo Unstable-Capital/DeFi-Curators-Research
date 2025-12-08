@@ -46,6 +46,5 @@
 - performance
     - with just lending pools, the results seem quite impressive (~20% APY with incentives and ~10% without): [https://zyfiofficial.medium.com/zyfai-september-yield-report-145-02-yield-boost-6-89m-tvl-and-multichain-expansion-dec8cb99d5aa](https://zyfiofficial.medium.com/zyfai-september-yield-report-145-02-yield-boost-6-89m-tvl-and-multichain-expansion-dec8cb99d5aa)
         - might be a factor of smaller positions
-        - 
 
-![image.png](zyfai/image.png)
+[ZyFAI smart-account documentation](https://docs.zyf.ai/)
