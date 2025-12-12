@@ -1,0 +1,23 @@
+# Morpho Curators/Vaults
+
+- roles
+    - owner: multisig holder for admin tasks and curator appointment
+    - curator: multisig “chief risk officer”; enables and disables pools; set absolute or relative max caps for pools
+        - v2 allows for more fine grained control over collateral, oracle, protocol, and the absolute/relative caps thereof
+    - allocator: hot-key EOA rebalancing bot
+- tools
+    - public allocator
+        - moves funds between pools sharing similar risk profile
+        - there’s one for each vault
+        - not sure if implemented by the vault curator or Morpho
+    - liquidity adapter (this is different from a regular adapter, which exists for each pool the vault invests in)
+        - directly user interfacing. this is the contract where user’s capital land or exit
+        - typically good liquidity (probably also some low yield)
+        - each vault can select a liquidity adapter
+        - each liquidity source (e.g. pool) can enact a liquidity adapter (for vaults to use)
+    - adapter registry
+        - available for each vault to restrict adapter (asset allocation) access to certain protocols / pools
+        - technically can also route to external (non-Morpho) protocols, but this would no longer be considered a Morpho vault
+- vault setup
+    - entirely permissionless (wow!) via the app or scripts
+    - owner elects curator/sentinel (risk managers), who elects allocator/adapter
